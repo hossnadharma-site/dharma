@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hossnadharma.fr/sitemap.xml
