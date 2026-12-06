@@ -1,0 +1,39 @@
+{
+  "redirects": [
+    {
+      "source": "/accompagnements.html",
+      "destination": "/espaces-de-rencontre.html",
+      "permanent": true
+    },
+    {
+      "source": "/cercles.html",
+      "destination": "/espaces-de-rencontre.html",
+      "permanent": true
+    },
+    {
+      "source": "/danse-therapie.html",
+      "destination": "/actualites.html",
+      "permanent": true
+    },
+    {
+      "source": "/retraite.html",
+      "destination": "/retraite-femmes-camargue.html",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        }
+      ]
+    }
+  ]
+}

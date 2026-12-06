@@ -12,3 +12,6 @@ Site statique HTML/CSS/JavaScript. La branche v3-redesign reste la référence d
 
 ## Tests
 Servir la racine avec un serveur HTTP local. Vérifier les liens, le menu clavier et mobile, les images, les métadonnées et le rendu avant fusion. Les informations légales et les événements doivent être validés avant publication. Ne pas modifier le DNS avant validation de la production.
+
+## V4
+Le style complémentaire est dans css/v4.css. Les anciennes URLs disposent de redirections permanentes dans vercel.json. Les pages de contact et créations sont des pages statiques. Avant publication, valider les mentions légales, les photos, les événements datés et les liens externes. Le domaine principal prévu est hossnadharma.fr.
